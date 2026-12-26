@@ -1,0 +1,8 @@
+{
+  "name": "factory-board",
+  "version": "0.1.0",
+  "description": "A side pane that shows every job as a track, read from ~/.claude/work/goals. /board opens it.",
+  "author": { "name": "Meeko Estores" },
+  "license": "SEE LICENSE IN LICENSE.md",
+  "types": "./types/index.d.ts"
+}

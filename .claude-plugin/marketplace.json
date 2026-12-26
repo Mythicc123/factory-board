@@ -1,0 +1,5 @@
+{
+  "name": "factory-board",
+  "owner": { "name": "Meeko Estores" },
+  "plugins": [{ "name": "factory-board", "source": "./" }]
+}
